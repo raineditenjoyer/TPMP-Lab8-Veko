@@ -1,0 +1,20 @@
+"task22_title" = "Гродненская область — рейсы автобусов";
+"task22_pick_city" = "Нажмите на город на карте: в таблице — маршруты, где он пункт отправления или назначения; снизу — погода.";
+"task22_selected_fmt" = "%@ — рейсов: %lld";
+"weather_placeholder" = "Погода: выберите город на карте.";
+"weather_loading" = "Загрузка погоды…";
+"weather_ok_fmt" = "%@: %.1f °C — %@";
+"weather_error_fmt" = "Ошибка погоды: %@";
+
+"city_grodno_map" = "Гродно";
+"city_lida_map" = "Лида";
+"city_slonim_map" = "Слоним";
+"city_volkovskysk_map" = "Волковыск";
+"city_smorgon_map" = "Сморгонь";
+"city_skidel_map" = "Скидель";
+"city_berezovka_map" = "Берестовица";
+"city_shmiany_map" = "Ошмяны";
+"city_zv_map" = "Зельва";
+"city_mast_map" = "Мосты";
+"city_tschuchyn_map" = "Щучин";
+"city_yvje_map" = "Ивье";

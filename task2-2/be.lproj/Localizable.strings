@@ -1,0 +1,20 @@
+"task22_title" = "Гродзенская вобласць — рэйсы аўтобусаў";
+"task22_pick_city" = "Націсніце горад на карце: у табліцы — маршруты, дзе ён адпраўленне ці прызначэнне; унізе — надвор'е.";
+"task22_selected_fmt" = "%@ — рэйсаў: %lld";
+"weather_placeholder" = "Надвор'е: абярыце горад на карце.";
+"weather_loading" = "Загрузка надвор'я…";
+"weather_ok_fmt" = "%@: %.1f °C — %@";
+"weather_error_fmt" = "Памылка надвор'я: %@";
+
+"city_grodno_map" = "Гродна";
+"city_lida_map" = "Ліда";
+"city_slonim_map" = "Слонім";
+"city_volkovskysk_map" = "Ваўкавыск";
+"city_smorgon_map" = "Смаргонь";
+"city_skidel_map" = "Скідаль";
+"city_berezovka_map" = "Бераставіца";
+"city_shmiany_map" = "Ашмяны";
+"city_zv_map" = "Зэльва";
+"city_mast_map" = "Масты";
+"city_tschuchyn_map" = "Шчучын";
+"city_yvje_map" = "Іўе";

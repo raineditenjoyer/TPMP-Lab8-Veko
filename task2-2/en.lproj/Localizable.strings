@@ -1,0 +1,20 @@
+"task22_title" = "Grodno Oblast — bus trips";
+"task22_pick_city" = "Tap a city on the map — table shows routes that start or end there; weather updates at the bottom.";
+"task22_selected_fmt" = "%@ — %lld route(s)";
+"weather_placeholder" = "Weather: select a city.";
+"weather_loading" = "Loading weather…";
+"weather_ok_fmt" = "%@: %.1f °C — %@";
+"weather_error_fmt" = "Weather error: %@";
+
+"city_grodno_map" = "Hrodna";
+"city_lida_map" = "Lida";
+"city_slonim_map" = "Slonim";
+"city_volkovskysk_map" = "Vawkavysk";
+"city_smorgon_map" = "Smarhoń";
+"city_skidel_map" = "Skidel";
+"city_berezovka_map" = "Bierastavica";
+"city_shmiany_map" = "Ashmyany";
+"city_zv_map" = "Zelva";
+"city_mast_map" = "Mosty";
+"city_tschuchyn_map" = "Shchuchyn";
+"city_yvje_map" = "Iŭje";
