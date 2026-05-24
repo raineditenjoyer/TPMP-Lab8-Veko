@@ -1,0 +1,25 @@
+"segment_signin" = "Вход";
+"segment_signup" = "Регистрация";
+"library_auth_title" = "Библиотека — вход";
+"ph_login" = "Логин";
+"ph_password" = "Пароль";
+"btn_continue" = "Продолжить";
+"err_fill_fields" = "Заполните логин и пароль.";
+"err_bad_login" = "Неверный вход.";
+"library_title" = "Моя библиотека";
+"btn_logout" = "Выйти";
+"detail_nav_title" = "Книга";
+"detail_year_fmt" = "Год издания";
+
+"book_war_peace_title" = "Война и мир";
+"book_tolstoy_author" = "Л. Н. Толстой";
+"book_master_margarita_title" = "Мастер и Маргарита";
+"book_bulgakov_author" = "М. А. Булгаков";
+"book_1984_title" = "1984";
+"book_orwell_author" = "Джордж Оруэлл";
+"book_huckleberry_title" = "Приключения Гекльберри Финна";
+"book_twain_author" = "Марк Твен";
+"book_alice_title" = "Алиса в Стране чудес";
+"book_carroll_author" = "Льюис Кэрролл";
+"book_principles_title" = "Происхождение видов";
+"book_darwin_author" = "Чарлз Дарвин";

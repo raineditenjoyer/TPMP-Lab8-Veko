@@ -1,0 +1,27 @@
+/* UI */
+"segment_signin" = "Sign In";
+"segment_signup" = "Sign Up";
+"library_auth_title" = "Library — sign in";
+"ph_login" = "Login";
+"ph_password" = "Password";
+"btn_continue" = "Continue";
+"err_fill_fields" = "Fill in login and password.";
+"err_bad_login" = "Invalid login.";
+"library_title" = "My library";
+"btn_logout" = "Log out";
+"detail_nav_title" = "Book";
+"detail_year_fmt" = "Year";
+
+/* Books */
+"book_war_peace_title" = "War and Peace";
+"book_tolstoy_author" = "Leo Tolstoy";
+"book_master_margarita_title" = "The Master and Margarita";
+"book_bulgakov_author" = "Mikhail Bulgakov";
+"book_1984_title" = "1984";
+"book_orwell_author" = "George Orwell";
+"book_huckleberry_title" = "Adventures of Huckleberry Finn";
+"book_twain_author" = "Mark Twain";
+"book_alice_title" = "Alice's Adventures in Wonderland";
+"book_carroll_author" = "Lewis Carroll";
+"book_principles_title" = "On the Origin of Species";
+"book_darwin_author" = "Charles Darwin";

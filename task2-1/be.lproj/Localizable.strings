@@ -1,0 +1,25 @@
+"segment_signin" = "Уваход";
+"segment_signup" = "Рэгістрацыя";
+"library_auth_title" = "Бібліятэка — уваход";
+"ph_login" = "Лагін";
+"ph_password" = "Пароль";
+"btn_continue" = "Далей";
+"err_fill_fields" = "Запоўніце лагін і пароль.";
+"err_bad_login" = "Няслушны ўваход.";
+"library_title" = "Мая бібліятэка";
+"btn_logout" = "Выйсці";
+"detail_nav_title" = "Кніга";
+"detail_year_fmt" = "Год выдання";
+
+"book_war_peace_title" = "Вайна і мір";
+"book_tolstoy_author" = "Л. М. Талстой";
+"book_master_margarita_title" = "Майстар і Маргарыта";
+"book_bulgakov_author" = "М. А. Булахаў";
+"book_1984_title" = "1984";
+"book_orwell_author" = "Джордж Оруэл";
+"book_huckleberry_title" = "Прыгоды Гекліберы Фіна";
+"book_twain_author" = "Марк Цвэн";
+"book_alice_title" = "Аліса ў Краіне цудаў";
+"book_carroll_author" = "Льюіс Кэрал";
+"book_principles_title" = "Паходжанне відаў";
+"book_darwin_author" = "Чарлз Дарвін";

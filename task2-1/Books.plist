@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>title_key</key>
+		<string>book_war_peace_title</string>
+		<key>author_key</key>
+		<string>book_tolstoy_author</string>
+		<key>symbol_name</key>
+		<string>book.closed.fill</string>
+		<key>year</key>
+		<string>1869</string>
+	</dict>
+	<dict>
+		<key>title_key</key>
+		<string>book_master_margarita_title</string>
+		<key>author_key</key>
+		<string>book_bulgakov_author</string>
+		<key>symbol_name</key>
+		<string>flame.fill</string>
+		<key>year</key>
+		<string>1967</string>
+	</dict>
+	<dict>
+		<key>title_key</key>
+		<string>book_1984_title</string>
+		<key>author_key</key>
+		<string>book_orwell_author</string>
+		<key>symbol_name</key>
+		<string>eye.slash.fill</string>
+		<key>year</key>
+		<string>1949</string>
+	</dict>
+	<dict>
+		<key>title_key</key>
+		<string>book_huckleberry_title</string>
+		<key>author_key</key>
+		<string>book_twain_author</string>
+		<key>symbol_name</key>
+		<string>figure.walk</string>
+		<key>year</key>
+		<string>1885</string>
+	</dict>
+	<dict>
+		<key>title_key</key>
+		<string>book_alice_title</string>
+		<key>author_key</key>
+		<string>book_carroll_author</string>
+		<key>symbol_name</key>
+		<string>hare.fill</string>
+		<key>year</key>
+		<string>1865</string>
+	</dict>
+	<dict>
+		<key>title_key</key>
+		<string>book_principles_title</string>
+		<key>author_key</key>
+		<string>book_darwin_author</string>
+		<key>symbol_name</key>
+		<string>leaf.fill</string>
+		<key>year</key>
+		<string>1859</string>
+	</dict>
+</array>
+</plist>
